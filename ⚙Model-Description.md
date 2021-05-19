@@ -1,5 +1,3 @@
-# ⚙Model Description
-
 ### Model Structure 1
 ![Model_Structure1](https://user-images.githubusercontent.com/57447946/118762294-ef17c780-b8b0-11eb-84c4-cf2ca6d07d91.PNG)
 
