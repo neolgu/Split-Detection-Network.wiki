@@ -7,7 +7,7 @@ Server address : http://sdnetapi.cf:5001/predict
 The image file must be sent in the form.
 
 ```
-http://sdnetapi.cf:5001/predict From(img: img file)
+http://sdnetapi.cf:5001/predict FORM(img: img file)
 ```
 
 Receive Protocol
