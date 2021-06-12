@@ -11,3 +11,4 @@
 ### step 3 : Crop the frame (tip - Cropping only the face part would lead to better outcome)
 ### step 4 : Submit the cropped frame to backend server(Flask server)
 ### step 5 : After a few seconds, the outcome that notifies that the cropped frame is real or fake would be alerted!
+## Simulation Link : https://youtu.be/rQa6uahCMP4
