@@ -4,7 +4,7 @@ Send protocol
 -------------
 Server address : http://sdnetapi.cf:5001/predict
 
-The image file must be sent in the form.
+The image file must be sent in the HTTP <form>.
 
 ```
 http://sdnetapi.cf:5001/predict FORM(img: img file)
@@ -14,7 +14,7 @@ Receive Protocol
 ----------------
 In a normal case, a json file is returned.
 ```
-{"pred_result": 0 or 1 // 0: Fake, 1: Real}
+{"pred_result": 0 or 1, "pred_probability": probability(float type) // 0: Fake, 1: Real}
 ```
 
 ### Error
