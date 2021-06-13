@@ -4,7 +4,9 @@ Send protocol
 -------------
 Server address : http://sdnetapi.cf:5001/predict
 
-The image file must be sent in the HTTP <form>.
+The protocol uses HTTP POST method & FORM.
+
+The image file must be sent in the HTTP <form>
 
 ```
 http://sdnetapi.cf:5001/predict FORM(img: img file)
