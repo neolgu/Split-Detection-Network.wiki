@@ -1,5 +1,6 @@
-## **Publication URL**
+# Publication URL
 > http://34.92.225.82:8081/
+
 # Simulation
 
 ## **1. Test for image**
@@ -16,4 +17,4 @@
 * step 5 : After a few seconds, the outcome that notifies that the cropped frame is real or fake would be alerted!
 
 ## **Simulation Link**
-> https://youtu.be/rQa6uahCMP4
+>
